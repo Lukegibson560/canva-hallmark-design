@@ -24,6 +24,27 @@ Paste this into any Claude chat:
 - Skills (and code execution) turned on in Claude.
 - The Canva connector connected, so Claude can create and edit designs. Without it, the skill still produces a paste-ready outline and design brief for Canva's own AI.
 
+## Install (ChatGPT)
+
+The ChatGPT edition uses the Hallmark themes and reviews each Canva design page against the brief before delivery.
+
+### Manual install
+
+1. Open [the ChatGPT edition of `SKILL.md`](canva-hallmark-design-chatgpt/SKILL.md), select **Raw**, and copy the full file, including the YAML frontmatter.
+2. In ChatGPT, open **Plugins** → **Skills** → **Add** → **Create with editor**.
+3. Paste the file into the editor and save the skill as `canva-hallmark-design-chatgpt`. Follow any install prompt in ChatGPT.
+
+### Install with a prompt
+
+Paste this prompt into ChatGPT:
+
+> Read the full skill file at https://raw.githubusercontent.com/Lukegibson560/canva-hallmark-design/main/canva-hallmark-design-chatgpt/SKILL.md and install it in my ChatGPT Skills as `canva-hallmark-design-chatgpt`. Preserve the YAML frontmatter and the skill instructions exactly as written. If this chat cannot install skills, tell me and point me to the manual installation steps in the repository README.
+
+### ChatGPT requirements
+
+- Access to **Skills** in ChatGPT and permission to add a personal skill. Availability depends on your plan, workspace settings, and ChatGPT surface. See [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+- A connected Canva app and access to the relevant Canva designs, assets, or Brand Kit for direct creation and editing. Without Canva access, the skill can still write a paste-ready Canva brief or review supplied screenshots and exports.
+
 ## Credits
 
 Design rules and themes from [Hallmark](https://github.com/nutlope/hallmark) by nutlope, used under the MIT License.
