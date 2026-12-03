@@ -1,5 +1,5 @@
 ---
-name: canva-hallmark-design-claude
+name: canva-hallmark-design
 description: Use when creating or polishing a slide deck, doc, report, poster or other design in Canva with the Canva connector, so it looks designed rather than generated, using Hallmark's design rules.
 ---
 
