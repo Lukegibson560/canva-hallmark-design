@@ -1,6 +1,6 @@
-# canva-hallmark-design-claude
+# canva-hallmark-design
 
-A Claude skill for making slide decks, docs, reports and posters in Canva that look designed rather than generated. It adapts [Hallmark](https://github.com/nutlope/hallmark)'s design rules (MIT) for Claude's Canva connector:
+A skill for making slide decks, docs, reports and posters in Canva that look designed rather than generated. It adapts [Hallmark](https://github.com/nutlope/hallmark)'s design rules (MIT) for Claude's Canva connector:
 
 - asks once for real material, audience, use and tone
 - picks one of 50 named themes (palette, fonts, colour posture), or your Canva brand kit
@@ -40,7 +40,7 @@ Paste this prompt into ChatGPT:
 
 > Read the full skill file at https://raw.githubusercontent.com/Lukegibson560/canva-hallmark-design/main/canva-hallmark-design-chatgpt/SKILL.md and install it in my ChatGPT Skills as `canva-hallmark-design-chatgpt`. Preserve the YAML frontmatter and the skill instructions exactly as written. If this chat cannot install skills, tell me and point me to the manual installation steps in the repository README.
 
-### ChatGPT requirements
+### Requirements
 
 - Access to **Skills** in ChatGPT and permission to add a personal skill. Availability depends on your plan, workspace settings, and ChatGPT surface. See [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 - A connected Canva app and access to the relevant Canva designs, assets, or Brand Kit for direct creation and editing. Without Canva access, the skill can still write a paste-ready Canva brief or review supplied screenshots and exports.
