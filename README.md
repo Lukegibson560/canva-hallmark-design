@@ -1,6 +1,6 @@
 # canva-hallmark-design
 
-A skill for making slide decks, docs, reports and posters in Canva that look designed rather than generated. It adapts [Hallmark](https://github.com/nutlope/hallmark)'s design rules (MIT) for Claude's Canva connector:
+A skill for making slide decks, docs, reports and posters in Canva that look designed rather than generated. It adapts [Hallmark](https://github.com/nutlope/hallmark)'s design rules (MIT) for Canva connector:
 
 - asks once for real material, audience, use and tone
 - picks one of 50 named themes (palette, fonts, colour posture), or your Canva brand kit
