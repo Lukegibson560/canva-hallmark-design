@@ -8,7 +8,7 @@ A Claude skill for making slide decks, docs, reports and posters in Canva that l
 - audits every page against a 10-point checklist and fixes what fails
 - has a fresh subagent, one that hasn't seen the work, review every page again to catch anything the first audit missed, before handing back
 
-## Install
+## Install (Claude)
 
 **Option 1: upload the zip**
 1. Download [`canva-hallmark-design-claude.zip`](canva-hallmark-design-claude.zip).
